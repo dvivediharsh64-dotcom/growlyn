@@ -1,16 +1,23 @@
-# growlyn
+# Growlyn – Personal Growth Tracker
 
-A new Flutter project.
+Growlyn is a cross-platform personal growth application designed to help users build better habits, monitor their progress, and stay consistent with their personal goals.
 
-## Getting Started
+## Features
+- User authentication
+- Habit creation and tracking
+- Personal progress monitoring
+- Visual progress charts
+- Personalized feedback (planned/in progress)
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter & Dart
+- Firebase Authentication
+- Supabase PostgreSQL
+- fl_chart
 
-A few resources to get you started if this is your first Flutter project:
+## Project Status
+Currently under development.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Developer
+Harsh Dvivedi
+Hemanshu Chaskar
